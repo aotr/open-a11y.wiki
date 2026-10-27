@@ -44,7 +44,7 @@ const engine = new AccessibilityEngine({
   storage: localStorageAdapter,
   config: mergeConfig({
     position: "bottom-right",
-    brand: { primary: "#0f6b4f", accent: "#d4a13a" },
+    brand: { primary: "#1f4bd8", accent: "#b23a25" },
   }),
 });
 

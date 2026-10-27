@@ -12,15 +12,16 @@ const config = mergeConfig({
   offset: [20, 20],
   blur: true,
   buttonSize: 56,
+  buttonSizeMobile: 44,
   showButton: true,
   defaultLanguage: "en",
   brand: {
     name: "Acme",
     url: "https://example.com",
     footerText: "Accessibility tools by Acme",
-    primary: "#0f6b4f",
-    primaryDark: "#0a4a37",
-    accent: "#d4a13a",
+    primary: "#1f4bd8",
+    primaryDark: "#1739a8",
+    accent: "#b23a25",
   },
   labels: {
     "widget.menuTitle": "Accessibility options",
@@ -48,6 +49,7 @@ const config = mergeConfig({
 | `blur` | boolean | `false` |
 | `enabled` | boolean | `true` |
 | `buttonSize` | number | `56` |
+| `buttonSizeMobile` | number | `44` |
 | `showButton` | boolean | `true` |
 | `triggerSelector` | string | `""` |
 | `defaultLanguage` / `lang` | string | `en` |
